@@ -216,6 +216,8 @@ Read in roughly this order to get oriented:
 | `AUTHORING.md` | How to actually write a new recipe from the command line — the real `validate-recipe` loop, a worked example, and real Cooklang import/export (including from a URL, e.g. recipes.cooklang.org). |
 | `LEARNINGS.md` | Index into the dated learnings log — split into `LEARNINGS_ENGINE.md`, `LEARNINGS_DOMAIN.md`, `LEARNINGS_TOOLING.md`, `LEARNINGS_PROCESS.md` (schema/engine gotchas, food-science/technique tradeoffs, CLI-tooling notes, and working-method/verification lessons, respectively). |
 | `REFERENCES.md` | Bibliography — every safety threshold and technique claim traced to a real source. |
+| `SIMULATOR_API.md` | Public TypeScript surface (`src/index.ts`) for direct-import consumers. |
+| `TORTILLA_WORLD_CONNECTION.md` | Architectural bridge to `tortilla-world` (React/Zustand kitchen UI): browser-bundling notes, verified ID maps, adapter seams, and phased rollout. |
 | `SIMULATION_TARGETS.md` | Research comparing simulator/robot-execution targets (PDDL, VirtualHome, AI2-THOR, OmniGibson, RoboCasa) for eventually grounding this model in a simulated or robot-executed world. Not yet chosen. |
 | `PORTING_TO_PYTHON.md` | Tips for a Python rewrite, mined from every doc and code comment here. |
 | `masideas.md` | The raw original brainstorm notes `CONCEPT.md` and `ENGINE_INVARIANTS.md` were written up from. |
